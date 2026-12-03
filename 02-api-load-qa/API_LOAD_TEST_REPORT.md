@@ -10,7 +10,7 @@
 ## 1. Executive Summary
 
 - **Playwright API Contract Suite:** **6 / 6 PASSED (100%)** in `14.2s`.
-- **Postman / Newman CLI Run:** **5 requests executed, 6 / 7 assertions passed** (1 assertion failed because Newman follows HTTP `302` redirects by default on `POST /logout` → `200 Login Page`).
+- **Postman / Newman CLI Run:** **5 requests executed, 7 / 7 assertions passed** in `4.3s` when run with `--ignore-redirects` (`avg 779ms`). Note: without `--ignore-redirects`, Newman follows HTTP `302` redirects on `POST /logout` → `200 Login Page` (6/7 assertions).
 - **PowerShell Endpoint Latency Sampler:** **80 total requests** (20 samples × 4 endpoints) — **0% error rate**.
 - **Concurrent Load Benchmark (10 Virtual Users):** **160 total requests** across `/hgm-masuk/login` (100 req) and `/hgm-masuk` (60 req) — **0% error rate**, **13.64–17.21 RPS**, P95 latency `1428–1756 ms`.
 - **Tooling Note:** `k6` binary was not installed locally, so `k6/load-test.js` is provided for CI/k6 environments while real concurrent load execution was performed using `load-runner.mjs` and PowerShell `scripts/run-api-load-qa.ps1`.
@@ -32,12 +32,12 @@
 
 ## 3. Postman / Newman CLI Execution Summary
 
-Executed via `npx newman run postman/HGM_Fleet_API.postman_collection.json -e postman/HGM_Fleet_Env.postman_environment.json`:
+Executed via `npx.cmd -y newman run postman/HGM_Fleet_API.postman_collection.json -e postman/HGM_Fleet_Env.postman_environment.json --ignore-redirects`:
 
-- **Total Requests:** 5 | **Total Assertions:** 7 (**6 Passed, 1 Failed**)
-- **Total Duration:** `4.9s` | **Total Data Received:** `221.71 kB`
-- **Average Response Time:** `879 ms` (Min: `337 ms`, Max: `1235 ms`, StdDev: `324 ms`)
-- **Failed Assertion Detail:** `04 - POST Logout without CSRF Token` received `200 OK` after Newman automatically followed the `302` redirect to `/hgm-masuk/login` (confirmed `302` when redirects are disabled).
+- **Total Requests:** 5 | **Total Assertions:** 7 (**7 Passed, 0 Failed**)
+- **Total Duration:** `4.3s` | **Total Data Received:** `61.67 kB`
+- **Average Response Time:** `779 ms` (Min: `465 ms`, Max: `1939 ms`, StdDev: `579 ms`)
+- **Redirect Note:** Running without `--ignore-redirects` causes Newman to follow the `302` redirect on `POST /logout` → `200 OK` (`/hgm-masuk/login`), which triggers an assertion mismatch unless redirects are ignored.
 
 ---
 

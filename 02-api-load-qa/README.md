@@ -6,7 +6,7 @@ Automated API contract verification and concurrent load benchmarking for **TrukK
 ```powershell
 npm.cmd install
 npx.cmd playwright test
-npx.cmd -y newman run postman/HGM_Fleet_API.postman_collection.json -e postman/HGM_Fleet_Env.postman_environment.json
+npx.cmd -y newman run postman/HGM_Fleet_API.postman_collection.json -e postman/HGM_Fleet_Env.postman_environment.json --ignore-redirects
 node load-runner.mjs
 powershell -ExecutionPolicy Bypass -File scripts/run-api-load-qa.ps1
 ```
