@@ -1,0 +1,279 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\laragon\\www\\HGM-Fleet-QA-Suite\\03-security-owasp-qa\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\laragon\\www\\HGM-Fleet-QA-Suite\\03-security-owasp-qa\\playwright.config.ts",
+    "rootDir": "C:/laragon/www/HGM-Fleet-QA-Suite/03-security-owasp-qa/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/laragon/www/HGM-Fleet-QA-Suite/03-security-owasp-qa/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/laragon/www/HGM-Fleet-QA-Suite/03-security-owasp-qa/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\laragon\\www\\HGM-Fleet-QA-Suite\\03-security-owasp-qa\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\laragon\\www\\HGM-Fleet-QA-Suite\\03-security-owasp-qa\\tests",
+        "snapshotDir": "C:\\laragon\\www\\HGM-Fleet-QA-Suite\\03-security-owasp-qa\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://skripsi-rizkym.wasmer.app",
+          "headless": true,
+          "screenshot": "on"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "artifacts/security-test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "security-owasp.spec.ts",
+      "file": "security-owasp.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "OWASP Web Security, Cookie, Header, CSRF & RBAC Audit",
+          "file": "security-owasp.spec.ts",
+          "line": 20,
+          "column": 6,
+          "specs": [
+            {
+              "title": "SEC-01: Chromium CDP Cookie Attributes & HTTP Security Headers Audit",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9127,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T09:33:15.197Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\laragon\\www\\HGM-Fleet-QA-Suite\\03-security-owasp-qa\\test-results\\security-owasp-OWASP-Web-S-0837c-HTTP-Security-Headers-Audit\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a8879be2be6828814f56-ca64c8e3a959ec82601a",
+              "file": "security-owasp.spec.ts",
+              "line": 29,
+              "column": 3
+            },
+            {
+              "title": "SEC-02: CSRF Enforcement Check (POST /logout & POST /livewire/update without CSRF token)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9854,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T09:33:24.712Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\laragon\\www\\HGM-Fleet-QA-Suite\\03-security-owasp-qa\\test-results\\security-owasp-OWASP-Web-S-c1047--update-without-CSRF-token-\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a8879be2be6828814f56-05c33f293ea6fb65da1f",
+              "file": "security-owasp.spec.ts",
+              "line": 66,
+              "column": 3
+            },
+            {
+              "title": "SEC-03: RBAC Broken Access Control - Staf & Supir cross-role route restrictions",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17957,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T09:33:34.597Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\laragon\\www\\HGM-Fleet-QA-Suite\\03-security-owasp-qa\\test-results\\security-owasp-OWASP-Web-S-872d4-oss-role-route-restrictions\\test-finished-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\laragon\\www\\HGM-Fleet-QA-Suite\\03-security-owasp-qa\\test-results\\security-owasp-OWASP-Web-S-872d4-oss-role-route-restrictions\\test-finished-2.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a8879be2be6828814f56-0a52b329df7d4c4b76e5",
+              "file": "security-owasp.spec.ts",
+              "line": 88,
+              "column": 3
+            },
+            {
+              "title": "SEC-04: Unauthenticated /driver/dashboard redirect target check (/login)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1268,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T09:33:52.596Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a8879be2be6828814f56-77b2e0b9609695d32444",
+              "file": "security-owasp.spec.ts",
+              "line": 124,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T09:33:14.357Z",
+    "duration": 39732.310999999994,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

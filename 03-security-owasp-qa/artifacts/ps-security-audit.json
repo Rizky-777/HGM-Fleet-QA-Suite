@@ -1,0 +1,117 @@
+﻿{
+    "Target":  "https://skripsi-rizkym.wasmer.app",
+    "Timestamp":  "2026-12-03T16:26:59.4901506+07:00",
+    "ResponseHeaders":  {
+                            "x-edge-app-version-id":  "dav_Ra7Iet1u3g98",
+                            "x-wasmer-request-id":  "ff98ae6c-7123-4b5e-a3ff-140990149d80",
+                            "x-edge-region":  "fr-roub1",
+                            "Set-Cookie":  "XSRF-TOKEN=eyJpdiI6Ikx0d1BmdWNGOHVTOEJwZHBBaFZXL1E9PSIsInZhbHVlIjoiL0pJUGhJLzhKRkhZYU5sOGtqZWtHYTN4a1BIdjFsNFlvclhUeE9IQXk3RDhNV1I2TWdoaU13U3E2T1ZVTGNMZVZEYVNPMndkZXRnazZEbTFrVHZPR1JLMjhsZUh2cFFIMnNBYTZaNFpOZjhkMmp5dzJ1N3lkN2FodEk4VkYveEwiLCJtYWMiOiJjZDg5ZTc4MjI4YzIwNGIxYjU1NDA0MjRhZDcyYjkxYjJlNjBmMDdkYWVmMTQyMmFhMTc2ODQwYzJmMmU0NmI0IiwidGFnIjoiIn0%3D; expires=Thu, 03 Dec 2026 11:27:11 GMT; Max-Age=7200; path=/; secure; samesite=lax,trukku-session=eyJpdiI6IlQ3bUZlQVRYK1paUDdwUi92WWRFS0E9PSIsInZhbHVlIjoiRjBtemNrUUhUR0xRUVowVGxhZWo4dlU3S0gycjhjNWZDckZHbnIwVzFQZnJGaTZRS1o4dGEzWmkrRmR2c0tmdENvV25jbXFUVnZVcVlkaFhDelIwdmZpdzhza1ZVVElBblllWm4xVDl5UmhPb3NUV1U4a0VudlRSbTBjMVhpSloiLCJtYWMiOiI2Zjc1ZDRiZTRmYzgxYzM4MjU2YzY4MDU1ZmMwYjcyMzZlODk1YzQ1YmEzZDNjYTU3ODg5OWEzZjdmZTQxODg3IiwidGFnIjoiIn0%3D; expires=Thu, 03 Dec 2026 11:27:11 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax",
+                            "Cache-Control":  "max-age=0, must-revalidate, no-cache, no-store, private",
+                            "x-edge-request-outcome":  "success",
+                            "Content-Type":  "text/html; charset=utf-8",
+                            "x-edge-rty":  "w",
+                            "X-Powered-By":  "PHP/8.3.36",
+                            "Expires":  "Fri, 01 Jan 1990 00:00:00 GMT",
+                            "Connection":  "keep-alive",
+                            "x-cache-status":  "BYPASS",
+                            "pragma":  "no-cache",
+                            "transfer-encoding":  "chunked",
+                            "Date":  "Thu, 03 Dec 2026 09:27:11 GMT",
+                            "x-phpix-version":  "0.3.1"
+                        },
+    "HeaderFindings":  [
+                           {
+                               "Header":  "Strict-Transport-Security",
+                               "Present":  false,
+                               "Value":  "MISSING"
+                           },
+                           {
+                               "Header":  "Content-Security-Policy",
+                               "Present":  false,
+                               "Value":  "MISSING"
+                           },
+                           {
+                               "Header":  "X-Frame-Options",
+                               "Present":  false,
+                               "Value":  "MISSING"
+                           },
+                           {
+                               "Header":  "X-Content-Type-Options",
+                               "Present":  false,
+                               "Value":  "MISSING"
+                           },
+                           {
+                               "Header":  "Referrer-Policy",
+                               "Present":  false,
+                               "Value":  "MISSING"
+                           },
+                           {
+                               "Header":  "Permissions-Policy",
+                               "Present":  false,
+                               "Value":  "MISSING"
+                           }
+                       ],
+    "AuthGuardResults":  [
+                             {
+                                 "Path":  "/hgm-masuk",
+                                 "Status":  302,
+                                 "Location":  "https://skripsi-rizkym.wasmer.app/hgm-masuk/login"
+                             },
+                             {
+                                 "Path":  "/hgm-masuk/users",
+                                 "Status":  302,
+                                 "Location":  "https://skripsi-rizkym.wasmer.app/hgm-masuk/login"
+                             },
+                             {
+                                 "Path":  "/hgm-masuk/trips",
+                                 "Status":  302,
+                                 "Location":  "https://skripsi-rizkym.wasmer.app/hgm-masuk/login"
+                             },
+                             {
+                                 "Path":  "/hgm-masuk/vehicles",
+                                 "Status":  302,
+                                 "Location":  "https://skripsi-rizkym.wasmer.app/hgm-masuk/login"
+                             },
+                             {
+                                 "Path":  "/driver/dashboard",
+                                 "Status":  302,
+                                 "Location":  "https://skripsi-rizkym.wasmer.app/login"
+                             }
+                         ],
+    "CsrfResults":  [
+                        {
+                            "Path":  "/logout",
+                            "Status":  302
+                        },
+                        {
+                            "Path":  "/hgm-masuk/login",
+                            "Status":  405
+                        },
+                        {
+                            "Path":  "/livewire/update",
+                            "Status":  302
+                        }
+                    ],
+    "ToolingStatus":  [
+                          {
+                              "Tool":  "sonar",
+                              "Status":  "NOT_INSTALLED"
+                          },
+                          {
+                              "Tool":  "rook",
+                              "Status":  "NOT_INSTALLED"
+                          },
+                          {
+                              "Tool":  "kane-cli",
+                              "Status":  "NOT_INSTALLED"
+                          },
+                          {
+                              "Tool":  "postman",
+                              "Status":  "NOT_INSTALLED"
+                          },
+                          {
+                              "Tool":  "newman",
+                              "Status":  "NOT_INSTALLED"
+                          }
+                      ]
+}

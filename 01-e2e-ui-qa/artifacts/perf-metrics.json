@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Login (Desktop 1440x900)",
+    "url": "/hgm-masuk/login",
+    "ttfbMs": 365,
+    "domContentLoadedMs": 2346,
+    "loadEventMs": 2347,
+    "fcpMs": 1572,
+    "lcpMs": 2104,
+    "cls": 0.0167,
+    "wallLoadMs": 3884,
+    "failedRequests": [],
+    "jsHeapUsedMB": 4.28
+  },
+  {
+    "name": "Admin Dashboard (Desktop 1440x900)",
+    "url": "/hgm-masuk",
+    "ttfbMs": 459,
+    "domContentLoadedMs": 792,
+    "loadEventMs": 796,
+    "fcpMs": 864,
+    "lcpMs": 864,
+    "cls": 0.0054,
+    "wallLoadMs": 2372,
+    "failedRequests": []
+  },
+  {
+    "name": "Fleet Monitoring Map (Desktop 1440x900)",
+    "url": "/hgm-masuk/fleet-monitoring",
+    "ttfbMs": 459,
+    "domContentLoadedMs": 842,
+    "loadEventMs": 884,
+    "fcpMs": 956,
+    "lcpMs": 1476,
+    "cls": 0,
+    "wallLoadMs": 2524,
+    "failedRequests": []
+  },
+  {
+    "name": "Haversine Calculator (Desktop 1440x900)",
+    "url": "/haversine",
+    "ttfbMs": 376,
+    "domContentLoadedMs": 780,
+    "loadEventMs": 1189,
+    "fcpMs": 868,
+    "lcpMs": 868,
+    "cls": 0.0016,
+    "wallLoadMs": 2754,
+    "failedRequests": []
+  },
+  {
+    "name": "Driver Dashboard (Mobile 390x844)",
+    "url": "/driver/dashboard",
+    "ttfbMs": 357,
+    "domContentLoadedMs": 558,
+    "loadEventMs": 569,
+    "fcpMs": 592,
+    "lcpMs": 592,
+    "cls": 0,
+    "wallLoadMs": 2103,
+    "failedRequests": []
+  }
+]

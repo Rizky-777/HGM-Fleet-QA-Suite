@@ -1,0 +1,64 @@
+[
+  {
+    "id": "API-01",
+    "endpoint": "GET /hgm-masuk/login",
+    "status": 200,
+    "latencyMs": 1300
+  },
+  {
+    "id": "API-02",
+    "endpoint": "GET /hgm-masuk (unauth)",
+    "status": 302,
+    "latencyMs": 903,
+    "location": "https://skripsi-rizkym.wasmer.app/hgm-masuk/login"
+  },
+  {
+    "id": "API-03",
+    "endpoint": "GET /driver/dashboard (unauth)",
+    "status": 302,
+    "latencyMs": 863,
+    "location": "https://skripsi-rizkym.wasmer.app/login"
+  },
+  {
+    "id": "API-04",
+    "endpoint": "GET /api/v1/non-existent-qa",
+    "status": 404,
+    "latencyMs": 874
+  },
+  {
+    "id": "API-05",
+    "endpoint": "POST /hgm-masuk/login",
+    "status": 405,
+    "latencyMs": 902
+  },
+  {
+    "id": "API-06",
+    "endpoint": "GET /hgm-masuk (auth)",
+    "status": 200,
+    "latencyMs": 1183
+  },
+  {
+    "id": "API-06",
+    "endpoint": "GET /hgm-masuk/vehicles (auth)",
+    "status": 200,
+    "latencyMs": 878
+  },
+  {
+    "id": "API-06",
+    "endpoint": "GET /hgm-masuk/trips (auth)",
+    "status": 200,
+    "latencyMs": 519
+  },
+  {
+    "id": "API-06",
+    "endpoint": "GET /hgm-masuk/fleet-monitoring (auth)",
+    "status": 200,
+    "latencyMs": 466
+  },
+  {
+    "id": "API-06",
+    "endpoint": "GET /haversine (auth)",
+    "status": 200,
+    "latencyMs": 373
+  }
+]

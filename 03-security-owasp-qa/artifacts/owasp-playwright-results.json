@@ -1,0 +1,70 @@
+{
+  "cookies": [
+    {
+      "name": "XSRF-TOKEN",
+      "domain": "skripsi-rizkym.wasmer.app",
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "trukku-session",
+      "domain": "skripsi-rizkym.wasmer.app",
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "headers": {
+    "strict-transport-security": "MISSING",
+    "content-security-policy": "MISSING",
+    "x-frame-options": "MISSING",
+    "x-content-type-options": "MISSING",
+    "referrer-policy": "MISSING",
+    "permissions-policy": "MISSING",
+    "server": "N/A"
+  },
+  "csrf": [
+    {
+      "endpoint": "POST /livewire/update (no CSRF token)",
+      "status": 302
+    },
+    {
+      "endpoint": "POST /logout (no CSRF token)",
+      "status": 302,
+      "postLogoutAdminStatus": 302
+    }
+  ],
+  "rbac": [
+    {
+      "actor": "staf@hgm.com",
+      "target": "/hgm-masuk/users",
+      "status": 403,
+      "finalUrl": "https://skripsi-rizkym.wasmer.app/hgm-masuk/users"
+    },
+    {
+      "actor": "supir@hgm.com",
+      "target": "/hgm-masuk",
+      "status": 403,
+      "finalUrl": "https://skripsi-rizkym.wasmer.app/hgm-masuk"
+    },
+    {
+      "actor": "supir@hgm.com",
+      "target": "/hgm-masuk/trips",
+      "status": 403,
+      "finalUrl": "https://skripsi-rizkym.wasmer.app/hgm-masuk/trips"
+    },
+    {
+      "actor": "supir@hgm.com",
+      "target": "/hgm-masuk/users",
+      "status": 403,
+      "finalUrl": "https://skripsi-rizkym.wasmer.app/hgm-masuk/users"
+    }
+  ],
+  "unauthenticatedRedirect": {
+    "source": "/driver/dashboard",
+    "status": 302,
+    "location": "https://skripsi-rizkym.wasmer.app/login",
+    "targetStatus": 302
+  }
+}

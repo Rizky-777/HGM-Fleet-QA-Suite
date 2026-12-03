@@ -1,0 +1,56 @@
+[
+  {
+    "page": "Login Page (Desktop 1440)",
+    "url": "/hgm-masuk/login",
+    "viewport": "1440x900",
+    "passes": 16,
+    "violationsCount": 0,
+    "incompleteCount": 1,
+    "violations": []
+  },
+  {
+    "page": "Admin Dashboard (Desktop 1440)",
+    "url": "/hgm-masuk",
+    "viewport": "1440x900",
+    "passes": 23,
+    "violationsCount": 0,
+    "incompleteCount": 1,
+    "violations": []
+  },
+  {
+    "page": "Driver Dashboard (Mobile 390)",
+    "url": "/driver/dashboard",
+    "viewport": "390x844",
+    "passes": 8,
+    "violationsCount": 1,
+    "incompleteCount": 1,
+    "violations": [
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
+        "nodesCount": 1,
+        "sampleTarget": "meta[name=\"viewport\"]"
+      }
+    ]
+  },
+  {
+    "page": "Haversine Calculator (Desktop 1440)",
+    "url": "/haversine",
+    "viewport": "1440x900",
+    "passes": 10,
+    "violationsCount": 1,
+    "incompleteCount": 1,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+        "nodesCount": 44,
+        "sampleTarget": ".text-gray-900 > .text-emerald-600"
+      }
+    ]
+  }
+]

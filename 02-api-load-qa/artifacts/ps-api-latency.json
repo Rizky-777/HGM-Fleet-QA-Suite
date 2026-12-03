@@ -1,0 +1,50 @@
+﻿[
+    {
+        "Endpoint":  "Login Page",
+        "Path":  "/hgm-masuk/login",
+        "Samples":  20,
+        "MinMs":  396,
+        "AvgMs":  501.6,
+        "P95Ms":  1647,
+        "MaxMs":  1647,
+        "StatusCodes":  {
+                            "200":  20
+                        }
+    },
+    {
+        "Endpoint":  "Root Redirect",
+        "Path":  "/",
+        "Samples":  20,
+        "MinMs":  345,
+        "AvgMs":  357.05,
+        "P95Ms":  381,
+        "MaxMs":  381,
+        "StatusCodes":  {
+                            "200":  20
+                        }
+    },
+    {
+        "Endpoint":  "Unauth Admin Guard",
+        "Path":  "/hgm-masuk",
+        "Samples":  20,
+        "MinMs":  706,
+        "AvgMs":  754.35,
+        "P95Ms":  989,
+        "MaxMs":  989,
+        "StatusCodes":  {
+                            "200":  20
+                        }
+    },
+    {
+        "Endpoint":  "404 Not Found",
+        "Path":  "/non-existent-qa-check",
+        "Samples":  20,
+        "MinMs":  364,
+        "AvgMs":  475.8,
+        "P95Ms":  1802,
+        "MaxMs":  1802,
+        "StatusCodes":  {
+                            "404":  20
+                        }
+    }
+]

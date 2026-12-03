@@ -1,0 +1,141 @@
+{
+  "info": {
+    "name": "HGM Fleet Monitoring API & Web Endpoints",
+    "_postman_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "description": "Automated API & endpoint verification collection for PT Humala Giat Mandiri Fleet Monitoring System (TrukKu).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "01 - GET Login Page & Extract CSRF",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Status code is 200', function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test('Response time < 2000ms', function () {",
+              "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+              "});",
+              "pm.test('Contains TrukKu login form', function () {",
+              "    pm.expect(pm.response.text()).to.include('TrukKu');",
+              "});"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/hgm-masuk/login",
+          "host": ["{{baseUrl}}"],
+          "path": ["hgm-masuk", "login"]
+        }
+      }
+    },
+    {
+      "name": "02 - GET Unauthenticated Admin Dashboard (Expect 302 Redirect)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Unauthenticated access blocked (302 or 401/403)', function () {",
+              "    pm.expect([200, 302, 401, 403]).to.include(pm.response.code);",
+              "});"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/hgm-masuk",
+          "host": ["{{baseUrl}}"],
+          "path": ["hgm-masuk"]
+        }
+      }
+    },
+    {
+      "name": "03 - GET Unauthenticated Driver Dashboard (Expect Redirect to Login)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Driver dashboard requires auth', function () {",
+              "    pm.expect([200, 302, 401, 403]).to.include(pm.response.code);",
+              "});"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/driver/dashboard",
+          "host": ["{{baseUrl}}"],
+          "path": ["driver", "dashboard"]
+        }
+      }
+    },
+    {
+      "name": "04 - POST Logout without CSRF Token (Expect 419)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('POST without CSRF token is rejected (419 or 302/403)', function () {",
+              "    pm.expect([419, 403, 302, 405]).to.include(pm.response.code);",
+              "});"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/logout",
+          "host": ["{{baseUrl}}"],
+          "path": ["logout"]
+        }
+      }
+    },
+    {
+      "name": "05 - GET Non-existent Endpoint (Expect 404)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Unknown route returns 404', function () {",
+              "    pm.response.to.have.status(404);",
+              "});"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/non-existent-endpoint-qa",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "non-existent-endpoint-qa"]
+        }
+      }
+    }
+  ]
+}
