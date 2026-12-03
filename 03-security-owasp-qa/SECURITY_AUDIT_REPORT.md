@@ -3,7 +3,7 @@
 **Document ID:** `SEC-OWASP-HGM-03`  
 **Target System:** `https://skripsi-rizkym.wasmer.app`  
 **Execution Date:** 2026-12-03  
-**Tools:** Playwright + Chromium CDP (`Network.getAllCookies`), PowerShell `.ps1` Security Scanner (`HttpWebRequest`), OWASP Top 10 Checklist  
+**Tools:** Playwright + Chromium CDP (`Network.getAllCookies`), PowerShell `.ps1` Security Scanner (`HttpWebRequest`), **Nuclei v3.11.1 (`nuclei-templates v10.5.3`)**, OWASP Top 10 Checklist  
 
 ---
 
@@ -63,7 +63,22 @@ A live OWASP Web Security & Access Control Audit was performed against **TrukKu 
 
 ---
 
-## 6. External QA & SAST Tooling Readiness Check (`rook-skill`, `TestMu AI`, `SonarQube`)
+## 6. Automated Vulnerability & Exposure Scan (Nuclei v3.11.1)
+
+Executed against `https://skripsi-rizkym.wasmer.app/hgm-masuk/login` using **42 signed templates** (`nuclei-templates v10.5.3`: `http-missing-security-headers`, `tech-detect`, `git-config`, `ssl`). Scan completed in **11.06s** with **18 matches** (`artifacts/nuclei-scan.txt`, `artifacts/nuclei-scan.json`):
+
+| Category | Nuclei Template / Finding | Observed Result | Severity |
+|---|---|---|---|
+| **SSL / TLS** | `ssl-issuer`, `wildcard-tls`, `tls-version` | Let's Encrypt (`*.wasmer.app`), **TLS 1.2 & TLS 1.3** enabled | `Info` (PASS) |
+| **Tech Stack** | `tech-detect` | `php`, `livewire`, `google-font-api` | `Info` |
+| **Exposure** | `git-config` (`.git/config`) | **0 matches** (not exposed) | `Info` (PASS) |
+| **Headers** | `http-missing-security-headers` | **10 missing headers** (`HSTS`, `CSP`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, `COEP`, `COOP`, `CORP`, `X-Permitted-Cross-Domain-Policies`) | `Info / Medium` |
+
+![Nuclei v3.11.1 Scan Evidence](./artifacts/screenshots/04-nuclei-scan-evidence.png)
+
+---
+
+## 7. External QA & SAST Tooling Readiness Check (`rook-skill`, `TestMu AI`, `SonarQube`)
 
 Checked via PowerShell `Get-Command` (`artifacts/ps-security-audit.json`):
 
@@ -76,7 +91,7 @@ Checked via PowerShell `Get-Command` (`artifacts/ps-security-audit.json`):
 
 ---
 
-## 7. Recommendations
+## 8. Recommendations
 
 1. **Add Laravel Security Headers Middleware:** Inject `Strict-Transport-Security`, `X-Frame-Options: SAMEORIGIN`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, and a baseline `Content-Security-Policy` (allowing Leaflet/OSM tiles & Vite assets).
 2. **Unify Driver Login Redirect:** Update `Authenticate` middleware so unauthenticated `/driver/dashboard` redirects directly to `/hgm-masuk/login` instead of `/login`.

@@ -1,0 +1,18 @@
+[ssl-issuer] [ssl] [info] skripsi-rizkym.wasmer.app:443 ["Let's Encrypt"]
+[ssl-dns-names] [ssl] [info] skripsi-rizkym.wasmer.app:443 ["*.wasmer.app"]
+[wildcard-tls] [ssl] [info] skripsi-rizkym.wasmer.app:443 ["SAN: [*.wasmer.app]","CN: *.wasmer.app"]
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+[http-missing-security-headers:x-frame-options] [http] [info] https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+[tech-detect:livewire] [http] [info] https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+[http-missing-security-headers:strict-transport-security] [http] [info] https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+[tech-detect:google-font-api] [http] [info] https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+[tech-detect:php] [http] [info] https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+[http-missing-security-headers:content-security-policy] [http] [info] https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+[http-missing-security-headers:permissions-policy] [http] [info] https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+[http-missing-security-headers:x-content-type-options] [http] [info] https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+[http-missing-security-headers:referrer-policy] [http] [info] https://skripsi-rizkym.wasmer.app/hgm-masuk/login
+[tls-version] [ssl] [info] skripsi-rizkym.wasmer.app:443 ["tls12"]
+[tls-version] [ssl] [info] skripsi-rizkym.wasmer.app:443 ["tls13"]
